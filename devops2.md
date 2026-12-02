@@ -1,5 +1,4 @@
-# Ram has developed application and while developing he made 100 commits , 
-now he wants to push all his commits into remote develop branch as a single commit . How he can achieve that ? 
+# Ram has developed application and while developing he made 100 commits , now he wants to push all his commits into remote develop branch as a single commit . How he can achieve that ? 
 
 --->
 Ram can achieve this using Git Squash.
